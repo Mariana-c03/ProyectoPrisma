@@ -1,0 +1,242 @@
+/*Registro*/
+::-webkit-scrollbar {
+    width: 10px;
+    height: 70px;
+}
+body.registro-body {
+    margin: 0;
+    background-color: #1e1e1e;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.registro-modal {
+    background-color: #000;
+    color: white;
+    padding: 20px 30px;
+    width: 500px;
+    height: 500px;
+    overflow-y: auto;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+    position: relative;
+}
+.cerrar {
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+}
+form input,
+form textarea {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    background-color: #111;
+    color: white;
+}
+.boton-registro {
+    width: 100%;
+    padding: 12px;
+    border-radius: 25px;
+    background-color: #ccc;
+    border: none;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+.cambiar {
+    text-align: center;
+    margin-top: 20px;
+}
+.cambiar a {
+    color: #1da1f2;
+    text-decoration: none;
+}
+
+/*Inicio sesion*/
+::-webkit-scrollbar { /* Scrollbar para Chrome/Edge */
+    width: 10px;
+}
+::-webkit-scrollbar-track {
+    background: #000;
+}
+::-webkit-scrollbar-thumb {
+    background-color: #444;
+    border-radius: 10px;
+    border: 2px solid #000;
+}
+::-webkit-scrollbar-thumb:hover {
+    background-color: #666;
+}
+.registro-modal { /* Scrollbar para Firefox */
+    scrollbar-width: thin;
+    scrollbar-color: #444 #000;
+}
+
+/*Pagina principal*/
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@300&display=swap');
+* {
+    font-family: 'Merriweather', serif;
+}
+
+.pagina {
+    background-color: black;
+    color: white;
+    height: 100vh;
+}
+.contenedor {
+    display: flex;
+    justify-content: space-between;
+}
+.menu {
+    width: 20%;
+    border-right: 1px solid #2f3336;
+    
+    padding: 0px 30px;
+}
+.logo {
+    display: flex;
+    align-items: center; /* Centra verticalmente */
+    gap: 10px;
+}
+.imagen {
+    width: 30px;
+    height: 30px;
+}
+.inicio {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 30px;
+    color: white;
+}
+.menu-item {
+    display: flex;
+    align-items: center;
+    gap: 10px; 
+    font-size: 18px;
+    cursor: pointer;
+}
+.boton_postear {
+    padding: 10px;
+    width: auto;
+    border-radius: 20px;
+    border: none;
+    width: 200px;
+    background-color: #01094E;
+    color: white;
+    font-size: 20px;
+}
+.contenido {
+    flex: 1;
+    padding: 20px;
+}
+.perfil {
+    border-bottom: 1px solid #2f3336;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+.perfil h2 {
+    margin-bottom: 5px;
+}
+.usuario {
+    color: gray;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+.info {
+    margin-top: 15px;
+    display: flex;
+    gap: 20px;
+    color: gray;
+    font-size: 14px;
+}
+.seguidores {
+    margin-top: 15px;
+    font-size: 14px;
+}
+.publicaciones {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 0 20px;
+}
+.post {
+    border-bottom: 1px solid #333;
+    padding-bottom: 20px;
+}
+.post-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.user {
+    color: gray;
+    font-size: 14px;
+    margin-left: 5px;
+}
+.post-text {
+    margin: 10px 0;
+    font-size: 16px;
+}
+.post-actions {
+    display: flex;
+    gap: 25px;
+    color: gray;
+    font-size: 14px;
+}
+.post-actions i {
+    margin-right: 6px;
+}
+.sugerencias {
+    width: 25%;
+    padding: 20px;
+    border-left: 1px solid #2f3336;
+}
+.buscador input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    background-color: #16181c;
+    color: white;
+    margin-bottom: 15px;
+}
+.tarjeta-sugerencias{
+    background-color: #01094E;
+    padding: 15px;
+    border-radius: 20px;
+}
+.usuario-sugerido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.info-user p {
+    margin: 0;
+    font-size: 14px;
+    color: #aaa;
+}
+.usuario-sugerido button {
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 20px;
+    padding: 5px 15px;
+    cursor: pointer;
+}
+.mostrar-mas {
+    color: #1d9bf0;
+    text-decoration: none;
+    font-size: 14px;
+}

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Iniciar sesión</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="registro-body">
+    <div class="registro-modal">
+        <span class="cerrar">&times;</span>
+        <h2>Inicia sesión</h2>
+
+        <form action="/login" method="POST">
+            <input type="email" id="correo" name="correo" placeholder="Correo" required>
+            <input type="password" id="contrasena" name="contrasena" placeholder="Contraseña" required>
+            <button type="submit" class="boton-registro">Iniciar sesión</button>
+        </form>
+
+        <p class="cambiar">¿No tienes cuenta? <a href="{{ url_for('index') }}">Crea una aquí</a></p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prisma</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=2">
+    <script src="https://kit.fontawesome.com/408b2af535.js" crossorigin="anonymous"></script>
+</head>
+
+<body class="pagina">
+    <div class="contenedor">
+        <div class="menu">
+            <div class="logo">
+                <img class="imagen" src="{{ url_for('static', filename='logo.png') }}" alt="logo">
+                <h1>Prisma</h1>
+            </div>
+            <div class="inicio">
+                <div class="menu-item"><i class="fa fa-house"></i><span>Inicio</span></div>
+                <div class="menu-item"><i class="fa-solid fa-magnifying-glass"></i><span>Explorar</span></div>
+                <div class="menu-item"><i class="fa-solid fa-bell"></i><span>Notificaciones</span></div>
+                <div class="menu-item"><i class="fa-solid fa-envelope"></i><span>Mensajes</span></div>
+                <div class="menu-item"><i class="fa-solid fa-circle-user"></i><span>Perfil</span></div>
+                <div class="menu-item"><i class="fa-solid fa-bookmark"></i><span>Favoritos</span></div>
+                <div class="menu-item"><i class="fa-solid fa-gear"></i><span>Configuracion</span></div>
+                <div class="menu-item"><i class="fa-solid fa-bars"></i><span>Mas opciones</span></div>      
+            </div>    
+            <button class="boton_postear">Postear</button>     
+        </div>
+
+        <div class="contenido">
+            <div class="perfil">
+                <h2>Prueba1 <i class="fa-solid fa-lock"></i></h2>
+                <p class="usuario">@Prueba__01</p>
+                <p>Apasionado por la tecnologia y el aprendizaje constante, en busca de nuevos retos</p>
+                <div class="info">
+                    <p><i class="fa-solid fa-location-dot"></i> Colombia</p>
+                    <p><i class="fa-solid fa-calendar-days"></i> Se unió el Mayo de 2025</p>
+                </div>
+                <div class="seguidores">
+                    <strong>18</strong> Siguiendo &nbsp;&nbsp; <strong>1</strong> Seguidor
+                </div>
+            </div>
+
+            <div class="publicaciones">
+                <div class="post">
+                    <div class="post-header">
+                        <strong>Prueba1</strong>
+                        <span class="user">@Prueba__01 · 3h</span>
+                    </div>
+                    <p class="post-text">50% memes, 50% buenas vibras</p>
+                    <div class="post-actions">
+                        <span><i class="fa-regular fa-comment"></i> 1</span>
+                        <span><i class="fa-solid fa-retweet"></i> 108</span>
+                        <span><i class="fa-regular fa-heart"></i> 219</span>
+                        <span><i class="fa-solid fa-chart-simple"></i> 12 mil</span>
+                    </div>
+                </div>
+
+                <div class="post">
+                    <div class="post-header">
+                        <strong>Prueba1</strong>
+                        <span class="user">@Prueba__01 · 1d</span>
+                    </div>
+                    <p class="post-text">Aprendiendo, riendo, repitiendo</p>
+                    <div class="post-actions">
+                        <span><i class="fa-regular fa-comment"></i> 5</span>
+                        <span><i class="fa-solid fa-retweet"></i> 200</span>
+                        <span><i class="fa-regular fa-heart"></i> 300</span>
+                        <span><i class="fa-solid fa-chart-simple"></i> 15 mil</span>
+                    </div>
+                </div>
+
+                <div class="post">
+                    <div class="post-header">
+                        <strong>Prueba1</strong>
+                        <span class="user">@Prueba__01 · 2d</span>
+                    </div>
+                    <p class="post-text">Cafe, codigo y calma</p>
+                    <div class="post-actions">
+                        <span><i class="fa-regular fa-comment"></i> 10</span>
+                        <span><i class="fa-solid fa-retweet"></i> 500</span>
+                        <span><i class="fa-regular fa-heart"></i> 1000</span>
+                        <span><i class="fa-solid fa-chart-simple"></i> 20 mil</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="sugerencias">
+            <div class="buscador">
+                <input type="text" placeholder="Buscar" />
+            </div>
+            <div class="tarjeta-sugerencias">
+                <h3>Tal vez te guste</h3>
+                <div class="usuario-sugerido">
+                    <div class="info-user">
+                        <strong>PENSAMIENTOS</strong>
+                        <p>@dimeconletras</p>
+                    </div>
+                    <button>Seguir</button>
+                </div>
+                <div class="usuario-sugerido">
+                    <div class="info-user">
+                        <strong>Stefanny</strong>
+                        <p>@StefannyMusk</p>
+                    </div>
+                    <button>Seguir</button>
+                </div>
+                <div class="usuario-sugerido">
+                    <div class="info-user">
+                        <strong>Teo Mercer<strong>
+                        <p>@TeoMercer</p>
+                    </div>
+                    <button>Seguir</button>
+                </div>
+                <div class="usuario-sugerido">
+                    <div class="info-user">
+                        <strong>Alma Libre<strong>
+                        <p>@versosdelalma</p>
+                    </div>
+                    <button>Seguir</button>
+                </div>
+                <div class="usuario-sugerido">
+                    <div class="info-user">
+                        <strong>Mentefluye<strong>
+                        <p>@piensalibre</p>
+                    </div>
+                    <button>Seguir</button>
+                </div>
+                <div class="usuario-sugerido">
+                    <div class="info-user">
+                        <strong>Aura Estetica<strong>
+                        <p>@brilloconalma</p>
+                    </div>
+                    <button>Seguir</button>
+                </div>
+                <div class="usuario-sugerido">
+                    <div class="info-user">
+                        <strong>Neo Mente<strong>
+                        <p>@tecnosueños</p>
+                    </div>
+                    <button>Seguir</button>
+                </div>
+                <div class="usuario-sugerido">
+                    <div class="info-user">
+                        <strong> Camila Cruz<strong>
+                        <p>@camcruzpoet</p>
+                    </div>
+                    <button>Seguir</button>
+                </div>
+                <a href="#" class="mostrar-mas">Mostrar más</a>
+            </div>
+        </div>
+
+
+    </div>
+</body>
+</html>

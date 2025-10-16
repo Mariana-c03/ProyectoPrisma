@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Crear cuenta</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="registro-body">
+    <div class="registro-modal">
+        <span class="cerrar">&times;</span>
+        <h2>Crear tu cuenta</h2>
+
+        <form action="/register" method="POST">
+            <input type="text" id="nombre" name="nombre" placeholder="Nombre" maxlength="50" required>
+            <input type="email" id="correo" name="correo" placeholder="Correo" required>
+            <input type="password" id="contrasena" name="contrasena" placeholder="Contraseña" required>
+            <input type="number" id="edad" name="edad" placeholder="Edad" required>
+            <textarea id="biografia" name="biografia" placeholder="Biografía" required></textarea>
+            <input type="text" id="ubicacion" name="ubicacion" placeholder="Ubicación" required>
+
+            <button type="submit" class="boton-registro">Siguiente</button>
+        </form>
+
+        <p class="cambiar">¿Ya tienes cuenta? <a href="{{ url_for('login') }}">Inicia sesión</a></p>
+    </div>
+</body>
+</html>
